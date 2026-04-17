@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>死を想え ― PERSONA 3 RELOAD ・ 全力攻撃</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rampart+One&family=RocknRoll+One&family=Reggae+One&family=Bungee&family=Bungee+Shade&family=Bowlby+One+SC&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;700;900&family=Work+Sans:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles-v2.css" />
+</head>
+<body>
+
+<!-- FX OVERLAYS -->
+<div class="halftone-fx" aria-hidden="true"></div>
+<div class="noise-fx" aria-hidden="true"></div>
+<div class="speed-fx" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<!-- VERTICAL TATEGAKI SIDEBAR -->
+<aside class="tategaki tategaki-left" aria-hidden="true">
+  <div class="tg-scroll">月光の刻・特別課外活動部・死を想え・ペルソナ三リロード・全力攻撃・ダークアワー・タルタロス・月光の刻・特別課外活動部</div>
+</aside>
+<aside class="tategaki tategaki-right" aria-hidden="true">
+  <div class="tg-scroll reverse">2009.04.06・岩戸台駅・月光館学園・S.E.E.S・アポシー・シンドローム・2009.04.06・岩戸台駅・月光館学園・S.E.E.S</div>
+</aside>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav-left">
+    <div class="logo-block">
+      <div class="logo-kanji">3</div>
+      <div class="logo-text">
+        <div class="logo-jp">ペルソナ</div>
+        <div class="logo-en">P3·RELOAD</div>
+      </div>
+    </div>
+  </div>
+  <nav class="nav-center">
+    <a href="#hero" data-n="01"><span>ATTACK</span><em>攻撃</em></a>
+    <a href="#aoa" data-n="02"><span>PERSONA</span><em>変身</em></a>
+    <a href="#sees" data-n="03"><span>MEMBERS</span><em>仲間</em></a>
+    <a href="#tower" data-n="04"><span>TARTARUS</span><em>塔</em></a>
+    <a href="#release" data-n="05"><span>RELEASE</span><em>発売</em></a>
+  </nav>
+  <button class="nav-cta">
+    <span class="nc-jp">購入</span>
+    <span class="nc-en">BUY</span>
+  </button>
+</header>
+
+<!-- =========== HERO =========== -->
+<section class="hero" id="hero">
+
+  <!-- Background kanji -->
+  <div class="mega-kanji" aria-hidden="true">
+    <span class="mk-1">死</span>
+    <span class="mk-2">想</span>
+  </div>
+
+  <!-- Diagonal slash panels -->
+  <div class="slash-bg" aria-hidden="true">
+    <div class="slash s1"></div>
+    <div class="slash s2"></div>
+    <div class="slash s3"></div>
+    <div class="slash s4"></div>
+  </div>
+
+  <!-- Halftone radial -->
+  <div class="halftone-radial halftone-hero" aria-hidden="true"></div>
+
+  <!-- Stage -->
+  <div class="hero-stage">
+
+    <!-- Top ribbon -->
+    <div class="ribbon">
+      <span>▸ EPISODE AEON</span>
+      <span>・</span>
+      <span>2024.02.02</span>
+      <span>・</span>
+      <span>岩戸台・ポートアイランド</span>
+      <span>・</span>
+      <span class="live">● LIVE</span>
+    </div>
+
+    <!-- Massive title -->
+    <h1 class="hero-title">
+      <span class="ht-en ht-en-1">
+        <span class="ht-slash"></span>
+        MEMENTO
+      </span>
+      <span class="ht-jp-mid">死を想え</span>
+      <span class="ht-en ht-en-2">
+        MORI<span class="ht-period">.</span>
+        <span class="ht-stripe">全力</span>
+      </span>
+    </h1>
+
+    <div class="hero-cols">
+      <div class="hc-left">
+        <p class="hero-tagline">
+          <span class="tag-top">TIME NEVER WAITS ――</span>
+          The <strong>25ᵗʰ Hour</strong> blooms. The moon turns sick and yellow.
+          Pull the trigger on your skull. Summon the beast inside.
+        </p>
+
+        <div class="hero-cta-wrap">
+          <button class="battle-btn" id="startBtn">
+            <span class="bb-inner">
+              <span class="bb-jp">戦闘開始</span>
+              <span class="bb-en">COMMENCE</span>
+            </span>
+            <span class="bb-arrow">▶</span>
+            <span class="bb-flash"></span>
+          </button>
+          <a class="ghost-btn" href="#aoa">
+            <span>SEE MORE</span>
+            <em>もっと見る</em>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3D floating tarot -->
+      <div class="floating-tarot">
+        <div class="ft-wrap">
+          <div class="ft-card">
+            <div class="ft-face ft-front">
+              <div class="ft-corner tl">0</div>
+              <div class="ft-corner br">0</div>
+              <div class="ft-center">
+                <div class="ft-glyph">M</div>
+                <div class="ft-arcana">THE FOOL</div>
+                <div class="ft-jp">愚者</div>
+              </div>
+              <div class="ft-rays"></div>
+            </div>
+          </div>
+          <div class="ft-card ft-card-bg">
+            <div class="ft-face ft-back">
+              <div class="ft-pattern"></div>
+            </div>
+          </div>
+          <div class="ft-card ft-card-bg2">
+            <div class="ft-face ft-back"></div>
+          </div>
+        </div>
+        <div class="ft-caption">
+          <span class="cap-arrow">→</span>
+          <span>WILD CARD · 切り札</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom status bar (battle-style HUD) -->
+    <div class="hud-bar">
+      <div class="hud-cell">
+        <div class="hc-label">HP</div>
+        <div class="hc-bar hc-hp"><div class="hc-fill" style="--w:84%"></div></div>
+        <div class="hc-num">840 / 999</div>
+      </div>
+      <div class="hud-cell">
+        <div class="hc-label">SP</div>
+        <div class="hc-bar hc-sp"><div class="hc-fill" style="--w:62%"></div></div>
+        <div class="hc-num">310 / 500</div>
+      </div>
+      <div class="hud-cell">
+        <div class="hc-label">THEURGY</div>
+        <div class="hc-bar hc-th"><div class="hc-fill" style="--w:100%"></div></div>
+        <div class="hc-num">READY</div>
+      </div>
+      <div class="hud-cell hud-time">
+        <div class="hc-label">TIME</div>
+        <div class="hc-big" id="hudTime">00:00</div>
+      </div>
+    </div>
+
+    <!-- Onomatopoeia bursts -->
+    <div class="burst burst-a" aria-hidden="true">ドン!</div>
+    <div class="burst burst-b" aria-hidden="true">ズガン</div>
+    <div class="burst burst-c" aria-hidden="true">キラ☆</div>
+
+  </div>
+</section>
+
+<!-- =========== MARQUEE RAIL =========== -->
+<div class="rail">
+  <div class="rail-track">
+    <span class="r-mega">全力攻撃</span><span class="r-mid">ALL-OUT ATTACK</span><span class="r-star">✦</span>
+    <span class="r-mega">ペルソナ</span><span class="r-mid">BURN YOUR DREAD</span><span class="r-star">✦</span>
+    <span class="r-mega">死を想え</span><span class="r-mid">MEMENTO MORI</span><span class="r-star">✦</span>
+    <span class="r-mega">月光館</span><span class="r-mid">GEKKOUKAN</span><span class="r-star">✦</span>
+    <span class="r-mega">全力攻撃</span><span class="r-mid">ALL-OUT ATTACK</span><span class="r-star">✦</span>
+    <span class="r-mega">ペルソナ</span><span class="r-mid">BURN YOUR DREAD</span><span class="r-star">✦</span>
+    <span class="r-mega">死を想え</span><span class="r-mid">MEMENTO MORI</span><span class="r-star">✦</span>
+    <span class="r-mega">月光館</span><span class="r-mid">GEKKOUKAN</span><span class="r-star">✦</span>
+  </div>
+</div>
+
+<!-- =========== ALL-OUT ATTACK =========== -->
+<section class="aoa" id="aoa">
+  <div class="aoa-halftone"></div>
+  <div class="aoa-lines" aria-hidden="true"></div>
+
+  <div class="aoa-stage">
+    <div class="aoa-label">// 02 — FINISHER SEQUENCE</div>
+
+    <h2 class="aoa-title">
+      <span class="aoa-1">ALL</span>
+      <span class="aoa-2">·OUT·</span>
+      <span class="aoa-3">ATTACK</span>
+    </h2>
+    <div class="aoa-jp">全力攻撃</div>
+
+    <div class="aoa-strip">
+      <div class="aoa-card" style="--d:0s">
+        <div class="aoa-n">01</div>
+        <div class="aoa-k">撃破</div>
+        <div class="aoa-e">KNOCK DOWN</div>
+        <p>Exploit the weakness. Slam every shadow to the floor.</p>
+      </div>
+      <div class="aoa-plus">+</div>
+      <div class="aoa-card" style="--d:.1s">
+        <div class="aoa-n">02</div>
+        <div class="aoa-k">総攻撃</div>
+        <div class="aoa-e">ALL-OUT</div>
+        <p>Every member piles on. Limbs blur. Screen explodes.</p>
+      </div>
+      <div class="aoa-plus">+</div>
+      <div class="aoa-card" style="--d:.2s">
+        <div class="aoa-n">03</div>
+        <div class="aoa-k">究極技</div>
+        <div class="aoa-e">THEURGY</div>
+        <p>Gauge at max. Unleash the signature. Burn your dread.</p>
+      </div>
+      <div class="aoa-plus aoa-eq">=</div>
+      <div class="aoa-card aoa-card-win" style="--d:.3s">
+        <div class="aoa-n">★</div>
+        <div class="aoa-k">勝利</div>
+        <div class="aoa-e">VICTORY</div>
+        <p>Curtain call. Silhouetted poses. Jazz stinger.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========== SEES FLIP CARDS =========== -->
+<section class="sees" id="sees">
+
+  <div class="sees-head">
+    <div class="sh-label">// 03 — CHARACTERS</div>
+    <h2 class="sees-title">
+      <span class="st-1">THE</span>
+      <span class="st-big">SEES</span>
+      <span class="st-sub">特別課外活動部</span>
+    </h2>
+    <p class="sees-lede">
+      Eight awakened. Eight arcana. Each carries a gun-shaped key called the Evoker and a beast of the soul. Flip a card to see the soul.
+    </p>
+  </div>
+
+  <div class="sees-deck" id="seesDeck">
+
+    <!-- MAKOTO -->
+    <article class="s-card" style="--acc:#ffd200; --b:#0066ff">
+      <div class="s-inner">
+        <div class="s-front">
+          <div class="s-banner">0 · THE FOOL</div>
+          <div class="s-portrait"><span>M</span></div>
+          <div class="s-name">
+            <div class="s-jp">主人公</div>
+            <div class="s-en">MAKOTO<br/>YUKI</div>
+          </div>
+          <div class="s-hint">→ FLIP</div>
+        </div>
+        <div class="s-back">
+          <div class="s-kanji">愚者</div>
+          <ul class="s-stats">
+            <li><b>PERSONA</b><i>ORPHEUS → MESSIAH</i></li>
+            <li><b>WEAPON</b><i>ONE-HANDED SWORD</i></li>
+            <li><b>ELEMENT</b><i>ALMIGHTY</i></li>
+            <li><b>TRAIT</b><i>WILD CARD</i></li>
+          </ul>
+          <div class="s-quote">"No matter what, I'll never let go of my dreams."</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- YUKARI -->
+    <article class="s-card" style="--acc:#ff52a0; --b:#a8124b">
+      <div class="s-inner">
+        <div class="s-front">
+          <div class="s-banner">II · PRIESTESS</div>
+          <div class="s-portrait"><span>Y</span></div>
+          <div class="s-name">
+            <div class="s-jp">岳羽ゆかり</div>
+            <div class="s-en">YUKARI<br/>TAKEBA</div>
+          </div>
+          <div class="s-hint">→ FLIP</div>
+        </div>
+        <div class="s-back">
+          <div class="s-kanji">巫女</div>
+          <ul class="s-stats">
+            <li><b>PERSONA</b><i>ISIS</i></li>
+            <li><b>WEAPON</b><i>COMPOUND BOW</i></li>
+            <li><b>ELEMENT</b><i>WIND · GARULA</i></li>
+            <li><b>TRAIT</b><i>ARCHERY CLUB</i></li>
+          </ul>
+          <div class="s-quote">"Don't you dare die on me!"</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- JUNPEI -->
+    <article class="s-card" style="--acc:#ff7b1f; --b:#8a2d00">
+      <div class="s-inner">
+        <div class="s-front">
+          <div class="s-banner">VIII · EMPEROR</div>
+          <div class="s-portrait"><span>J</span></div>
+          <div class="s-name">
+            <div class="s-jp">伊織順平</div>
+            <div class="s-en">JUNPEI<br/>IORI</div>
+          </div>
+          <div class="s-hint">→ FLIP</div>
+        </div>
+        <div class="s-back">
+          <div class="s-kanji">皇帝</div>
+          <ul class="s-stats">
+            <li><b>PERSONA</b><i>TRISMEGISTUS</i></li>
+            <li><b>WEAPON</b><i>TWO-HANDED SWORD</i></li>
+            <li><b>ELEMENT</b><i>FIRE · AGIDYNE</i></li>
+            <li><b>TRAIT</b><i>CLUTCH</i></li>
+          </ul>
+          <div class="s-quote">"Leave it to me! I got this!"</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- AKIHIKO -->
+    <article class="s-card" style="--acc:#7dd3fc; --b:#0c4a6e">
+      <div class="s-inner">
+        <div class="s-front">
+          <div class="s-banner">XI · JUSTICE</div>
+          <div class="s-portrait"><span>A</span></div>
+          <div class="s-name">
+            <div class="s-jp">真田明彦</div>
+            <div class="s-en">AKIHIKO<br/>SANADA</div>
+          </div>
+          <div class="s-hint">→ FLIP</div>
+        </div>
+        <div class="s-back">
+          <div class="s-kanji">正義</div>
+          <ul class="s-stats">
+            <li><b>PERSONA</b><i>CAESAR</i></li>
+            <li><b>WEAPON</b><i>FIST / GLOVES</i></li>
+            <li><b>ELEMENT</b><i>ELEC · ZIODYNE</i></li>
+            <li><b>TRAIT</b><i>BOXING CAPTAIN</i></li>
+          </ul>
+          <div class="s-quote">"Come at me like you mean it."</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- MITSURU -->
+    <article class="s-card" style="--acc:#b59cff; --b:#2e1065">
+      <div class="s-inner">
+        <div class="s-front">
+          <div class="s-banner">III · EMPRESS</div>
+          <div class="s-portrait"><span>M</span></div>
+          <div class="s-name">
+            <div class="s-jp">桐条美鶴</div>
+            <div class="s-en">MITSURU<br/>KIRIJO</div>
+          </div>
+          <div class="s-hint">→ FLIP</div>
+        </div>
+        <div class="s-back">
+          <div class="s-kanji">女帝</div>
+          <ul class="s-stats">
+            <li><b>PERSONA</b><i>ARTEMISIA</i></li>
+            <li><b>WEAPON</b><i>RAPIER</i></li>
+            <li><b>ELEMENT</b><i>ICE · BUFUDYNE</i></li>
+            <li><b>TRAIT</b><i>EXECUTIONER</i></li>
+          </ul>
+          <div class="s-quote">"Time for some execution."</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- FUUKA -->
+    <article class="s-card" style="--acc:#86efac; --b:#14532d">
+      <div class="s-inner">
+        <div class="s-front">
+          <div class="s-banner">IX · HERMIT</div>
+          <div class="s-portrait"><span>F</span></div>
+          <div class="s-name">
+            <div class="s-jp">山岸風花</div>
+            <div class="s-en">FUUKA<br/>YAMAGISHI</div>
+          </div>
+          <div class="s-hint">→ FLIP</div>
+        </div>
+        <div class="s-back">
+          <div class="s-kanji">隠者</div>
+          <ul class="s-stats">
+            <li><b>PERSONA</b><i>JUNO</i></li>
+            <li><b>WEAPON</b><i>NONE · NAVIGATOR</i></li>
+            <li><b>ELEMENT</b><i>SUPPORT</i></li>
+            <li><b>TRAIT</b><i>ANALYZE · ORACLE</i></li>
+          </ul>
+          <div class="s-quote">"I'll guide you. You're not alone."</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- AIGIS -->
+    <article class="s-card" style="--acc:#f5f1e6; --b:#475569">
+      <div class="s-inner">
+        <div class="s-front">
+          <div class="s-banner">XXII · AEON</div>
+          <div class="s-portrait"><span>A</span></div>
+          <div class="s-name">
+            <div class="s-jp">アイギス</div>
+            <div class="s-en">AIGIS</div>
+          </div>
+          <div class="s-hint">→ FLIP</div>
+        </div>
+        <div class="s-back">
+          <div class="s-kanji">永劫</div>
+          <ul class="s-stats">
+            <li><b>PERSONA</b><i>PALLADION → ATHENA</i></li>
+            <li><b>WEAPON</b><i>ANTI-SHADOW UNIT</i></li>
+            <li><b>ELEMENT</b><i>PIERCE · ALMIGHTY</i></li>
+            <li><b>TRAIT</b><i>ORGIA MODE</i></li>
+          </ul>
+          <div class="s-quote">"Protection protocol: engaged."</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- SHINJIRO -->
+    <article class="s-card" style="--acc:#ff2d4d; --b:#450a0a">
+      <div class="s-inner">
+        <div class="s-front">
+          <div class="s-banner">XII · HANGED MAN</div>
+          <div class="s-portrait"><span>S</span></div>
+          <div class="s-name">
+            <div class="s-jp">荒垣真次郎</div>
+            <div class="s-en">SHINJIRO<br/>ARAGAKI</div>
+          </div>
+          <div class="s-hint">→ FLIP</div>
+        </div>
+        <div class="s-back">
+          <div class="s-kanji">吊人</div>
+          <ul class="s-stats">
+            <li><b>PERSONA</b><i>CASTOR</i></li>
+            <li><b>WEAPON</b><i>BATTLE AXE</i></li>
+            <li><b>ELEMENT</b><i>STRIKE</i></li>
+            <li><b>TRAIT</b><i>OLD FRIEND</i></li>
+          </ul>
+          <div class="s-quote">"Tch. Let's get this over with."</div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- =========== TARTARUS =========== -->
+<section class="tower-sec" id="tower">
+
+  <div class="tower-head">
+    <div class="sh-label">// 04 — DUNGEON</div>
+    <h2 class="tower-title">
+      <span class="tt-jp">塔</span>
+      <span class="tt-en">TARTARUS</span>
+      <span class="tt-num">264F</span>
+    </h2>
+    <p class="tower-lede">
+      When the clock strikes the 25ᵗʰ hour, the school bleeds upward into a labyrinth. Six blocks. 264 floors. One truth.
+    </p>
+  </div>
+
+  <div class="tower-grid">
+
+    <!-- Isometric 3D tower -->
+    <div class="iso-scene" aria-hidden="true">
+      <div class="iso-tower">
+        <div class="iso-floor" style="--f:0"></div>
+        <div class="iso-floor" style="--f:1"></div>
+        <div class="iso-floor" style="--f:2"></div>
+        <div class="iso-floor" style="--f:3"></div>
+        <div class="iso-floor" style="--f:4"></div>
+        <div class="iso-floor" style="--f:5"></div>
+        <div class="iso-floor" style="--f:6"></div>
+        <div class="iso-spike"></div>
+        <div class="iso-moon"></div>
+      </div>
+    </div>
+
+    <!-- Block listing -->
+    <ol class="block-list">
+      <li style="--i:0"><span class="bl-n">I</span><span class="bl-k">THEBEL</span><span class="bl-j">テベル</span><span class="bl-f">F01—F21</span></li>
+      <li style="--i:1"><span class="bl-n">II</span><span class="bl-k">ARQA</span><span class="bl-j">アルカ</span><span class="bl-f">F22—F63</span></li>
+      <li style="--i:2"><span class="bl-n">III</span><span class="bl-k">YABBASHAH</span><span class="bl-j">ヤバシャー</span><span class="bl-f">F64—F118</span></li>
+      <li style="--i:3"><span class="bl-n">IV</span><span class="bl-k">TZIAH</span><span class="bl-j">ツィア</span><span class="bl-f">F119—F172</span></li>
+      <li style="--i:4"><span class="bl-n">V</span><span class="bl-k">HARABAH</span><span class="bl-j">ハラバ</span><span class="bl-f">F173—F213</span></li>
+      <li style="--i:5"><span class="bl-n">VI</span><span class="bl-k">ADAMAH</span><span class="bl-j">アダマ</span><span class="bl-f">F214—F253</span></li>
+      <li class="bl-final" style="--i:6"><span class="bl-n">★</span><span class="bl-k">MONAD</span><span class="bl-j">モナド</span><span class="bl-f">F254—F264</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- =========== MOONRISE / RELEASE =========== -->
+<section class="release" id="release">
+
+  <!-- Hokusai-ish waves bg -->
+  <div class="wave-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <pattern id="dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1.6" fill="#ffd200" opacity=".4"/>
+        </pattern>
+      </defs>
+      <path class="wv wv-1" d="M0,420 Q180,320 360,420 T720,420 T1080,420 T1440,420 L1440,600 L0,600 Z" fill="#0066ff"/>
+      <path class="wv wv-2" d="M0,470 Q180,390 360,470 T720,470 T1080,470 T1440,470 L1440,600 L0,600 Z" fill="#003299"/>
+      <path class="wv wv-3" d="M0,520 Q180,460 360,520 T720,520 T1080,520 T1440,520 L1440,600 L0,600 Z" fill="url(#dots)"/>
+      <path class="wv wv-4" d="M0,540 Q200,500 400,540 T800,540 T1200,540 T1440,540 L1440,600 L0,600 Z" fill="#0a0f2c"/>
+    </svg>
+  </div>
+
+  <div class="moon-stage">
+    <div class="big-moon" aria-hidden="true">
+      <div class="bm-body"></div>
+      <div class="bm-rings">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="bm-kanji">月</div>
+    </div>
+  </div>
+
+  <div class="release-inner">
+    <div class="sh-label">// 05 — ON SALE</div>
+    <h2 class="release-title">
+      <span class="rt-top">AVAILABLE NOW</span>
+      <span class="rt-date">02·02·24</span>
+      <span class="rt-jp">発売中</span>
+    </h2>
+
+    <div class="platforms">
+      <span class="pf">PS5</span>
+      <span class="pf">PS4</span>
+      <span class="pf">XBOX X|S</span>
+      <span class="pf">STEAM</span>
+      <span class="pf">SWITCH</span>
+      <span class="pf">GAME PASS</span>
+    </div>
+
+    <div class="release-cta">
+      <button class="battle-btn battle-btn-lg">
+        <span class="bb-inner">
+          <span class="bb-jp">購入する</span>
+          <span class="bb-en">PURCHASE NOW</span>
+        </span>
+        <span class="bb-arrow">▶</span>
+      </button>
+      <a class="ghost-btn ghost-btn-lg" href="#">
+        <span>WATCH TRAILER</span>
+        <em>予告編</em>
+      </a>
+    </div>
+
+    <blockquote class="final-quote">
+      <div class="fq-mark">「</div>
+      <p>
+        No matter what trials await us,<br/>
+        we must hold on to our hopes and dreams.<br/>
+        We cannot let them go.
+      </p>
+      <cite>― IGOR · VELVET ROOM</cite>
+      <div class="fq-mark fq-mark-close">」</div>
+    </blockquote>
+  </div>
+</section>
+
+<!-- =========== FOOTER =========== -->
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <div class="fb-3">3</div>
+      <div class="fb-text">
+        <div class="fb-1">PERSONA</div>
+        <div class="fb-2">RELOAD</div>
+      </div>
+    </div>
+
+    <div class="foot-cols">
+      <div class="fc">
+        <h5>THE GAME</h5>
+        <a href="#">STORY · 物語</a>
+        <a href="#">CHARACTERS · 仲間</a>
+        <a href="#">TRAILERS · 予告編</a>
+      </div>
+      <div class="fc">
+        <h5>PURCHASE</h5>
+        <a href="#">PLAYSTATION</a>
+        <a href="#">XBOX · GAME PASS</a>
+        <a href="#">STEAM</a>
+        <a href="#">NINTENDO SWITCH</a>
+      </div>
+      <div class="fc">
+        <h5>FOLLOW</h5>
+        <a href="#">TWITTER · X</a>
+        <a href="#">YOUTUBE</a>
+        <a href="#">INSTAGRAM</a>
+        <a href="#">DISCORD</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot-mega" aria-hidden="true">
+    <span>PERSONA·3·RELOAD</span>
+    <span class="fm-jp">全力攻撃</span>
+  </div>
+
+  <div class="foot-bottom">
+    <span>© ATLUS · © SEGA</span>
+    <span>ESRB · M 17+</span>
+    <span class="fb-jp">時は待ってくれない。</span>
+    <span>v2 · 死を想え</span>
+  </div>
+</footer>
+
+<script src="script-v2.js"></script>
+</body>
+</html>
